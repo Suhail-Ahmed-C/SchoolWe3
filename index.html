@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurture - Learning Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Google Font (optional) -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+ <!-- Flaticon / Icomoon (already in your project) -->
+<link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
+<!-- Icon font (Icomoon / similar used in your template) -->
+<link rel="stylesheet" href="fonts/icomoon/style.css">
+
+<!-- Fancybox (for gallery popup) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+      /* Custom Properties for consistency */
+:root {
+    --primary-teal: #00c292;
+    --text-dark: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar Styling */
+.navbar-brand span {
+    font-size: 1.5rem;
+}
+.nav-item a:hover{
+    color: #00a17a;
+}
+
+.btn-enroll {
+    background-color: var(--primary-teal);
+    color: white;
+    font-weight: 600;
+}
+
+.btn-enroll:hover {
+    background-color: #00a17a;
+    color: white;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                url('https://preview.colorlib.com/theme/nurture/images/hero_bg.jpg') no-repeat center center/cover ;
+    position: relative;
+}
+
+.btn-explore {
+    background-color: var(--primary-teal);
+    color: white;
+    letter-spacing: 1px;
+}
+.btn-explore:hover{
+    background-color: #00a17a;
+
+}
+
+/* Play Button Styling */
+.play-btn {
+    width: 80px;
+    height: 80px;
+    background-color: var(--primary-teal);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.play-btn:hover {
+    transform: scale(1.1);
+}
+
+
+/* Section */
+.overlay-section {
+  height: 320px;
+  position: relative;
+  
+}
+
+/* Background Image */
+.overlay-bg {
+  position: absolute;
+  inset: 0;
+  background: url() center/cover no-repeat;
+  z-index: 0;
+}
+
+/* Cards Wrapper */
+.overlay-cards {
+  position: absolute;
+  bottom: -220px;
+  width: 100%;
+  z-index: 2;
+}
+
+/* Card */
+.overlay-card {
+  padding: 35px 25px;
+  color: #fff;
+  height: 100%;
+  transition: 0.3s ease;
+}
+
+.overlay-card h3 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.overlay-card p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Icon Circle */
+.icon-circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+
+}
+
+.icon-circle i {
+  font-size: 26px;
+  color: #fff;
+}
+/* Colors */
+.bg-green { background: #6fbf00; }
+.bg-orange { background: #f26c21; }
+.bg-blue { background: #4bb3df; }
+
+/* Hover Effect */
+.overlay-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Mobile Fix */
+@media (max-width: 768px) {
+  .overlay-section {
+    height: auto;
+    padding-bottom: 100px;
+  }
+
+  .overlay-cards {
+    position: relative;
+    bottom: 0;
+    margin-top: 30px;
+  }
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 600;
+  color: #1db954;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  width: 40px;
+  height: 3px;
+  background: #ff7a00;
+  display: block;
+  margin: 10px auto 0;
+}
+
+.section-subtitle {
+  max-width: 700px;
+  margin: 15px auto 0;
+  color: #666;
+}
+
+.offer-card {
+  padding: 25px;
+  transition: all 0.3s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-8px);
+}
+
+.offer-card h5 {
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.offer-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.icon-box {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 26px;
+}
+
+/* Colors */
+.green { background: #e9f7ef; color: #28a745; }
+.orange { background: #fff1e6; color: #ff7a00; }
+.blue { background: #eaf4ff; color: #0d6efd; }
+.purple { background: #f1edff; color: #6f42c1; }
+.teal { background: #e6fffa; color: #20c997; }
+.yellow { background: #fff8e1; color: #ffc107; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero1-section {
+  position: relative;
+  min-height: 100vh;
+  background: url("https://preview.colorlib.com/theme/nurture/images/hero_bg_2.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero1-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  max-width: 650px;
+  margin: 0 auto 25px;
+  line-height: 1.7;
+}
+
+.btn-enroll {
+ 
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-enroll:hover {
+  
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 34px;
+  }
+}
+
+.about-section {
+  background: #fff;
+}
+
+.line-bottom {
+  position: relative;
+  font-weight: 700;
+}
+
+.line-bottom::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #00c292;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+}
+
+.ul-check li {
+  padding-left: 25px;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.ul-check li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #00c292;
+  font-weight: bold;
+}
+
+.counter {
+  font-size: 36px;
+  font-weight: 700;
+  color: #00c292;
+}
+
+.caption-2 {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.video-box {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  
+}
+
+.play-btn {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  color: #fff;
+  background: rgba(0,0,0,0.4);
+  transition: 0.3s;
+  top: 220px;
+}
+
+.video-box:hover .play-btn {
+  background: rgba(63, 255, 178, 0.6);
+}
+
+.section-title {
+  position: relative;
+    padding-bottom: 10px;
+    color: #0fb78d;
+}
+
+/* News */
+.news-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.news-img {
+  width: 180px;
+  object-fit: cover;
+}
+
+.news-body {
+  padding: 20px;
+}
+
+/* Pricing */
+.pricing-card {
+  text-align: center;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.pricing-card.active {
+  background: #0fb78d;
+  color: #fff;
+}
+
+.pricing-card.active .btn {
+  background: #fff;
+  color: #0fb78d;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.pricing-card ul li {
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+
+
+.section-title {
+  font-weight: 700;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+/* Testimonials */
+.testimonial-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.testimonial-card p {
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.author img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Accordion Images */
+.accordion-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.accordion-button{
+    background: #0fb78d;
+}
+
+.site-footer {
+  background: #0fb78d;
+    font-size: 14px;
+    color: #ffffff;
+    padding: 70px 0;
+}
+
+.site-footer h3, 
+.site-footer h4 {
+  color: #fff;
+  font-weight: 600;
+}
+
+.site-footer p,
+.site-footer address,
+.site-footer a {
+  color: #bfc5cb;
+  font-size: 14px;
+}
+
+.site-footer a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.site-footer a:hover {
+  color: #fff;
+}
+
+.social a {
+  font-size: 18px;
+  color: #bfc5cb;
+}
+
+.social a:hover {
+  color: #fff;
+}
+
+/* Gallery grid */
+.instagram-gallery {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.instagram-gallery img {
+  width: 100%;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.instagram-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Loader */
+#overlayer {
+  position: fixed;
+  inset: 0;
+  background: #fff;
+  z-index: 9999;
+  display: none;
+}
+
+.loader {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">Nurture<span class="text-success">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active text-success" href="#">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">Dropdown</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Submenu 1</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Our Staff</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+                <a href="#" class="btn btn-enroll rounded-pill px-4 py-2">ENROLL NOW</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-text text-white">
+                    <h1 class="display-3 fw-bold mb-4">Learning Center for Your Kids</h1>
+                    <p class="lead mb-5">Another free template by Colorlib. Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                    <a href="#" class="btn btn-explore rounded-pill px-5 py-3 fw-bold">EXPLORE NOW</a>
+                </div>
+                <div class="col-lg-6 text-center position-relative">
+                    <div class="play-button-container">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<section class="overlay-section position-relative">
+  <!-- Background Image -->
+  <div class="overlay-bg"></div>
+
+  <div class="container position-relative">
+    <div class="row g-0 justify-content-center overlay-cards">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="overlay-card bg-green">
+          <div class="icon-circle">
+            <i class="bi bi-mortarboard-fill"></i>
+          </div>
+          <h3>Learn</h3>
+          <p>
+            Far far away, behind the word mountains, far from the countries
+            Vokalia and Consonantia, there live the blind texts.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="overlay-card bg-orange">
+          <div class="icon-circle">
+            <i class="bi bi-controller"></i>
+          </div>
+          <h3>Play</h3>
+          <p>
+            Far far away, behind the word mountains, far from the countries
+            Vokalia and Consonantia, there live the blind texts.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="overlay-card bg-blue">
+          <div class="icon-circle">
+            <i class="bi bi-cup-hot-fill"></i>
+          </div>
+          <h3>Meal</h3>
+          <p>
+            Far far away, behind the word mountains, far from the countries
+            Vokalia and Consonantia, there live the blind texts.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="offer-section py-5">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+      <h2 class="section-title">What We Offer</h2>
+      <p class="section-subtitle">
+        Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.
+      </p>
+    </div>
+
+    <!-- Content -->
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-card text-center">
+          <div class="icon-box green">
+            <i class="bi bi-music-note-beamed"></i>
+          </div>
+          <h5>Music Class</h5>
+          <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-card text-center">
+          <div class="icon-box orange">
+            <i class="bi bi-calculator"></i>
+          </div>
+          <h5>Math Class</h5>
+          <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-card text-center">
+          <div class="icon-box blue">
+            <i class="bi bi-book"></i>
+          </div>
+          <h5>English Class</h5>
+          <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-card text-center">
+          <div class="icon-box purple">
+            <i class="bi bi-journal-text"></i>
+          </div>
+          <h5>Reading for Kids</h5>
+          <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-card text-center">
+          <div class="icon-box teal">
+            <i class="bi bi-triangle"></i>
+          </div>
+          <h5>History Class</h5>
+          <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-card text-center">
+          <div class="icon-box yellow">
+            <i class="bi bi-lightning-fill"></i>
+          </div>
+          <h5>Active Class</h5>
+          <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="hero1-section">
+  <div class="hero1-overlay"></div>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 mx-auto text-center text-white hero-content">
+        <h1>Education for Tomorrow's Leaders</h1>
+        <p>
+          Far far away, behind the word mountains, far from the countries
+          Vokalia and Consonantia, there live the blind texts.
+        </p>
+        <a href="#" class="btn btn-enroll">ENROLL NOW</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-section py-5">
+  <div class="container">
+    <div class="row justify-content-between align-items-center">
+
+      <!-- LEFT CONTENT -->
+      <div class="col-lg-5 mb-5">
+        <h2 class="line-bottom mb-4" data-aos="">About Us</h2>
+
+        <p data-aos="" data-aos-delay="100">
+          Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+          there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the
+          Semantics, a large language ocean.
+        </p>
+
+        <ul class="list-unstyled ul-check mb-5" data-aos="" data-aos-delay="200">
+          <li>Separated they live</li>
+          <li>Bookmarksgrove right at the coast</li>
+          <li>large language ocean</li>
+        </ul>
+
+        <!-- COUNTERS -->
+        <div class="row count-numbers mb-5">
+          <div class="col-4 text-center" data-aos="">
+            <span class="counter"><span data-number="4000">0</span>+</span>
+            <div class="caption-2">Students</div>
+          </div>
+
+          <div class="col-4 text-center" >
+            <span class="counter"><span data-number="49">0</span></span>
+            <div class="caption-2">Teachers</div>
+          </div>
+
+          <div class="col-4 text-center" data-aos="" data-aos-delay="200">
+            <span class="counter"><span data-number="12">0</span></span>
+            <div class="caption-2">Awards</div>
+          </div>
+        </div>
+
+        <div data-aos="" data-aos-delay="300">
+          <a href="#" class="btn btn-success me-2">Admission</a>
+          <a href="#" class="btn btn-outline-success">Learn More</a>
+        </div>
+      </div>
+
+      <!-- RIGHT VIDEO -->
+      <div class="col-lg-6" data-aos="" data-aos-delay="400">
+        <div class="video-box">
+          <a href="https://vimeo.com/342333493" data-fancybox>
+            <span class="play-btn">▶</span>
+            <img src="https://preview.colorlib.com/theme/nurture/images/about_1.jpg" class="img-fluid rounded" alt="About">
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">School News</h2>
+      <p class="text-muted">
+        Stay updated with the latest announcements, events, and academic activities.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- News Item -->
+      <div class="col-lg-6">
+        <div class="news-card d-flex">
+          <img src="https://preview.colorlib.com/theme/nurture/images/hero_bg.jpg" alt="News" class="news-img">
+          <div class="news-body">
+            <h5>Education for Tomorrow’s Leaders</h5>
+            <small class="text-muted">📅 June 22, 2025 | 👤 Admin</small>
+            <p class="mt-2">
+              Our curriculum focuses on leadership, creativity, and strong academic foundations.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- News Item -->
+      <div class="col-lg-6">
+        <div class="news-card d-flex">
+          <img src="https://preview.colorlib.com/theme/nurture/images/hero_bg_2.jpg" alt="News" class="news-img">
+          <div class="news-body">
+            <h5>Admissions Open for New Session</h5>
+            <small class="text-muted">📅 July 01, 2025 | 👤 Admin</small>
+            <p class="mt-2">
+              Enroll now and secure your child’s future with quality open schooling.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">Fee Structure</h2>
+      <p class="text-muted">
+        Affordable and flexible fee plans designed for all students.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Plan 1 -->
+      <div class="col-lg-4">
+        <div class="pricing-card">
+          <h4>Primary Level</h4>
+          <p>Classes 1 – 5</p>
+          <h2 class="price">Rs. 2,500</h2>
+          <span class="text-muted">per month</span>
+          <ul>
+            <li>Qualified Teachers</li>
+            <li>Basic Subjects</li>
+            <li>Monthly Tests</li>
+          </ul>
+          <button class="btn btn-outline-success w-100">Enroll Now</button>
+        </div>
+      </div>
+
+      <!-- Plan 2 -->
+      <div class="col-lg-4">
+        <div class="pricing-card active">
+          <h4>Secondary Level</h4>
+          <p>Classes 6 – 10</p>
+          <h2 class="price">Rs. 4,500</h2>
+          <span class="text-muted">per month</span>
+          <ul>
+            <li>Board Exam Preparation</li>
+            <li>Experienced Faculty</li>
+            <li>Career Guidance</li>
+          </ul>
+          <button class="btn btn-success w-100">Enroll Now</button>
+        </div>
+      </div>
+
+      <!-- Plan 3 -->
+      <div class="col-lg-4">
+        <div class="pricing-card">
+          <h4>Higher Secondary</h4>
+          <p>Classes 11 – 12</p>
+          <h2 class="price">Rs. 6,500</h2>
+          <span class="text-muted">per month</span>
+          <ul>
+            <li>Science / Commerce / Arts</li>
+            <li>Exam-Oriented Teaching</li>
+            <li>Flexible Learning</li>
+          </ul>
+          <button class="btn btn-outline-success w-100">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- ================= TESTIMONIALS ================= -->
+      <div class="col-lg-4">
+        <h3 class="section-title mb-4">Testimonials</h3>
+
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Testimonial 1 -->
+            <div class="carousel-item active">
+              <div class="testimonial-card">
+                <p>
+                  “Far far away, behind the mountains, our students thrive in a nurturing environment.”
+                </p>
+                <div class="author d-flex align-items-center mt-3">
+                  <img src="https://preview.colorlib.com/theme/nurture/images/person_1.jpg" alt="John Doe">
+                  <div class="ms-3">
+                    <h6 class="mb-0">John Doe</h6>
+                    <small>CEO, Founder</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <p>
+                  “The teachers are professional and caring. My child enjoys every class.”
+                </p>
+                <div class="author d-flex align-items-center mt-3">
+                  <img src="https://preview.colorlib.com/theme/nurture/images/person_2.jpg" alt="James Woodland">
+                  <div class="ms-3">
+                    <h6 class="mb-0">James Woodland</h6>
+                    <small>Designer at Facebook</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <p>
+                  “Excellent school with a safe environment and innovative learning methods.”
+                </p>
+                <div class="author d-flex align-items-center mt-3">
+                  <img src="https://preview.colorlib.com/theme/nurture/images/person_3.jpg" alt="Rob Smith">
+                  <div class="ms-3">
+                    <h6 class="mb-0">Rob Smith</h6>
+                    <small>Product Designer at Twitter</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ================= WHY CHOOSE US ================= -->
+      <div class="col-lg-8">
+        <h3 class="section-title mb-4">Why Choose Us</h3>
+        <p class="text-muted mb-4">
+          We provide quality education, a safe environment, and professional teachers focused on your child’s growth.
+        </p>
+
+        <div class="accordion" id="whyChooseUs">
+
+          <!-- Item 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button " style="background: #0fb78d;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                Good Teachers & Staff
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show">
+              <div class="accordion-body d-flex gap-3">
+                <img src="https://preview.colorlib.com/theme/nurture/images/about_1.jpg" class="accordion-img rounded" alt="Teachers">
+                <p>Our teachers are highly experienced and focus on conceptual clarity and student success.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                Character Building
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse">
+              <div class="accordion-body d-flex gap-3">
+                <img src="https://preview.colorlib.com/theme/nurture/images/about_2.jpg" class="accordion-img rounded" alt="Character">
+                <p>We emphasize discipline, ethics, and strong moral values in all students.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                Safe Environment
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse">
+              <div class="accordion-body d-flex gap-3">
+                <img src="https://preview.colorlib.com/theme/nurture/images/about_1.jpg" class="accordion-img rounded" alt="Safety">
+                <p>We prioritize student safety, guidance, and well-being throughout their learning journey.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer text-light">
+  <div class="container py-5">
+
+    <div class="row gy-4">
+
+      <!-- ABOUT -->
+      <div class="col-lg-3">
+        <h3>About Nurture<span class="text-white">.</span></h3>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+
+        <h4 class="mt-4">Connect</h4>
+        <ul class="social list-unstyled d-flex gap-3 mt-3">
+          <li><a href="#"><span class="icon-instagram"></span></a></li>
+          <li><a href="#"><span class="icon-twitter"></span></a></li>
+          <li><a href="#"><span class="icon-facebook"></span></a></li>
+          <li><a href="#"><span class="icon-linkedin"></span></a></li>
+          <li><a href="#"><span class="icon-pinterest"></span></a></li>
+          <li><a href="#"><span class="icon-dribbble"></span></a></li>
+        </ul>
+      </div>
+
+      <!-- PROJECTS -->
+      <div class="col-lg-2">
+        <h3>Projects</h3>
+        <ul class="links list-unstyled">
+          <li><a href="#">Web Design</a></li>
+          <li><a href="#">HTML5</a></li>
+          <li><a href="#">CSS3</a></li>
+          <li><a href="#">jQuery</a></li>
+          <li><a href="#">Bootstrap</a></li>
+        </ul>
+      </div>
+
+      <!-- GALLERY -->
+      <div class="col-lg-3">
+        <h3>Gallery</h3>
+        <ul class="instagram-gallery list-unstyled d-grid">
+          <li><a data-fancybox="gal" href="https://preview.colorlib.com/theme/nurture/images/gal_1.jpg"><img src="https://preview.colorlib.com/theme/nurture/images/gal_1.jpg"></a></li>
+          <li><a data-fancybox="gal" href="images/gal_2.jpg"><img src="https://preview.colorlib.com/theme/nurture/images/gal_2.jpg"></a></li>
+          <li><a data-fancybox="gal" href="images/gal_3.jpg"><img src="https://preview.colorlib.com/theme/nurture/images/gal_3.jpg"></a></li>
+          <li><a data-fancybox="gal" href="images/gal_4.jpg"><img src="https://preview.colorlib.com/theme/nurture/images/gal_4.jpg"></a></li>
+          <li><a data-fancybox="gal" href="images/gal_5.jpg"><img src="https://preview.colorlib.com/theme/nurture/images/gal_5.jpg"></a></li>
+          <li><a data-fancybox="gal" href="images/gal_6.jpg"><img src="https://preview.colorlib.com/theme/nurture/images/gal_6.jpg"></a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-lg-3">
+        <h3>Contact</h3>
+        <address>43 Raymouth Rd. Baltemoer, London 3910</address>
+        <ul class="links list-unstyled">
+          <li><a href="tel:+11234567890">+1(123)-456-7890</a></li>
+          <li><a href="tel:+11234567890">+1(123)-456-7890</a></li>
+          <li><a href="mailto:info@mydomain.com">info@mydomain.com</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="row mt-5">
+      <div class="col text-center">
+        <p class="small">
+          Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+          All rights reserved | Made with <i class="icon-heart text-danger"></i> by
+          <a href="https://colorlib.com" target="_blank">Colorlib</a>
+        </p>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Loader -->
+<div id="overlayer"></div>
+<div class="loader">
+  <div class="spinner-border text-primary"></div>
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+<script>
+
+  window.addEventListener('scroll', function() {
+    const nav = document.querySelector('nav');
+    if (window.scrollY > 50) {
+        nav.classList.add('shadow-sm', 'py-2');
+        nav.classList.remove('py-3');
+    } else {
+        nav.classList.remove('shadow-sm', 'py-2');
+        nav.classList.add('py-3');
+    }
+});
+
+
+  AOS.init({
+    duration: 900,
+    once: true,
+  });
+
+document.querySelectorAll(".overlay-card").forEach(card => {
+    card.addEventListener("mouseenter", () => {
+      card.style.boxShadow = "0 20px 40px rgba(0,0,0,0.25)";
+    });
+    card.addEventListener("mouseleave", () => {
+      card.style.boxShadow = "none";
+    });
+  });
+
+  document.querySelectorAll('.offer-card').forEach(card => {
+    card.addEventListener('mouseenter', () => {
+      card.style.boxShadow = '0 15px 30px rgba(0,0,0,0.08)';
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.boxShadow = 'none';
+    });
+  });
+
+ const btn = document.querySelector('.btn-enroll');
+  btn.addEventListener('click', () => {
+    btn.innerText = "PROCESSING...";
+    setTimeout(() => {
+      btn.innerText = "ENROLL NOW";
+    }, 1200);
+  });  
+
+  AOS.init({
+  duration: 1000,
+  once: true
+});
+
+// Counter animation
+document.querySelectorAll("[data-number]").forEach(counter => {
+  let target = +counter.getAttribute("data-number");
+  let count = 0;
+  let increment = target / 80;
+
+  function update() {
+    count += increment;
+    if (count < target) {
+      counter.innerText = Math.floor(count);
+      requestAnimationFrame(update);
+    } else {
+      counter.innerText = target;
+    }
+  }
+  update();
+});
+
+document.querySelectorAll('.pricing-card button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    alert('Admission team will contact you soon!');
+  });
+});
+
+Fancybox.bind("[data-fancybox='gal']", {
+    Thumbs: false,
+    Toolbar: true,
+  });
+</script>
+
+</body>
+</html>
